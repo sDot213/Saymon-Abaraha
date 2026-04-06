@@ -14,8 +14,3 @@ Cloud and Cybersecurity enthusiast focused on building practical IT skills throu
 - Automation and monitoring
 
 I believe the best way to learn technology is by building real systems and solving real problems.
-
-## Projects
-- AWS Static Website Hosting.
-- Serverless API on AWS.
-- Scalable Cloud Application.
